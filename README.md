@@ -4,6 +4,9 @@ The user inputs their day, month, and year of birth, and the program computes th
 
 Features :
 Calculates age in years, months, and days
+
 Uses Python’s datetime module for accurate calculations
+
 Simple terminal interface
+
 Beginner-friendly, no external libraries required
